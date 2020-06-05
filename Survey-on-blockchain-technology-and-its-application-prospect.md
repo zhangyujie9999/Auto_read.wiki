@@ -126,3 +126,14 @@ platform[EB/OL].https://github.com/ethereum/ wiki/wiki/WhitePaper.<br>
 [24] 张 晶, 李育冬.区块链技术在我国市场化个人征信中的应用初探[J],征信, 2020(05).<br>
 [25] 张文越.资产证券化中区块链技术的应用探索、问题挑战与监管对策[J]. 科技与金融,2020(04).<br>
 [26] M. Beller and J. Hejderup, "Blockchain-Based Software Engineering," 2019 IEEE/ACM 41st International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER), Montreal, QC, Canada, 2019, pp. 53-56, doi: 10.1109/ICSE-NIER.2019.00022.<br>
+
+
+<br><br>
+# 作者
+### 陈鹏<br>
+### GitHub：flashcp<br>
+撰写和修改综述报告，完成报告正文有关区块链技术的业界先进代表和推进软件工程方面内容。<br>
+
+### 王恬<br>
+### GitHub：wt593666396<br>
+主要负责综述报告撰写和修改，完成报告正文有关区块链技术概述、在中国发展以及经典应用和开发框架的部分。<br>
