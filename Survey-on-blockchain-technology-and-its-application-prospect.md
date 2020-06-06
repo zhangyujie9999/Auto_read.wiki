@@ -137,3 +137,5 @@ platform[EB/OL].https://github.com/ethereum/ wiki/wiki/WhitePaper.<br>
 ### 王恬、赵叶清、刘丽华<br>
 ### GitHub：wt593666396<br>
 主要负责综述报告撰写和修改，完成报告正文有关区块链技术概述、在中国发展以及经典应用和开发框架的部分。<br>
+
+**[区块链前沿技术专题综述报告](https://github.com/zhangyujie9999/Auto_read/blob/chenchen/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF%E4%B8%93%E9%A2%98%E7%BB%BC%E8%BF%B0%E6%8A%A5%E5%91%8A.pptx)**
