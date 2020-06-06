@@ -130,10 +130,10 @@ platform[EB/OL].https://github.com/ethereum/ wiki/wiki/WhitePaper.<br>
 
 <br><br>
 # 作者
-### 陈鹏<br>
+### 陈鹏、张宇捷、何志洋<br>
 ### GitHub：flashcp<br>
 撰写和修改综述报告，完成报告正文有关区块链技术的业界先进代表和推进软件工程方面内容。<br>
 
-### 王恬<br>
+### 王恬、赵叶清、刘丽华<br>
 ### GitHub：wt593666396<br>
 主要负责综述报告撰写和修改，完成报告正文有关区块链技术概述、在中国发展以及经典应用和开发框架的部分。<br>
